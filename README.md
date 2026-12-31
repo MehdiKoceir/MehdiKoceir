@@ -1,166 +1,31 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:00D4FF,100:7B2CBF&height=180&section=header&text=Mehdi%20Koceir&fontSize=45&fontColor=ffffff&animation=fadeIn" width="100%" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:00D4FF,100:7B2CBF&height=155&section=header&text=Mehdi%20Koceir&fontSize=48&fontColor=ffffff&animation=fadeIn" width="100%" alt="Mehdi Koceir" />
 
-# Full Stack Developer & Computer Systems Student
+**Full-stack developer · Master's student in Computer Systems & Networks**
 
-Building modern web, mobile, and AI-powered applications.
-
-</div>
-
----
-
-## 👨‍💻 About Me
-
-- Master's Student in Computer Systems & Networks (SIR)
-- Full Stack Developer
-- Passionate about AI, Cloud Computing, and Software Engineering
-- Building modern and scalable applications
-- Continuously learning new technologies and best practices
-- Open to internships, collaborations, and exciting projects
-
----
-
-## 🚀 What I Build
-
-- Full Stack Web Applications
-- Mobile Applications
-- SaaS Products
-- AI Workflow Automation Systems
-- Embedded Systems Projects
-- REST APIs and Database Solutions
-- Modern UI/UX Interfaces
-
----
-
-## 🛠️ Tech Stack
-
-### Frontend
-
-<p>
-<img src="https://skillicons.dev/icons?i=html,css,js,ts,react,nextjs" />
-</p>
-
-### Backend
-
-<p>
-<img src="https://skillicons.dev/icons?i=nodejs,express,python,postgres,mongodb" />
-</p>
-
-### Mobile Development
-
-<p>
-<img src="https://skillicons.dev/icons?i=react" />
-</p>
-
-### Tools & Technologies
-
-<p>
-<img src="https://skillicons.dev/icons?i=git,docker,linux,figma,nginx" />
-</p>
-
-### Currently Learning
-
-<p>
-<img src="https://skillicons.dev/icons?i=aws,kubernetes,terraform" />
-</p>
-
----
-
-## 📌 Featured Projects
-
-### Clinic Management System
-
-A Full Stack SaaS platform for managing appointments, doctors, patients, and medical records.
-
----
-
-### Smart Parking System
-
-An ESP32-based intelligent parking solution using ultrasonic sensors and automation.
-
----
-
-### EstateFlow AI
-
-An AI-powered real estate platform designed to simplify property management.
-
----
-
-### Salon Management Application
-
-A modern booking and management system for salons and barbershops.
-
----
-
-### AI Workflow Automation Projects
-
-Automation systems built using AI tools and modern workflows to improve productivity.
-
----
-
-## 🎯 2026 Learning Goals
-
-```text
-[x] Full Stack Development
-
-[x] React & Next.js
-
-[x] Database Design
-
-[x] Docker Basics
-
-[ ] Cloud Computing (AWS)
-
-[ ] Kubernetes
-
-[ ] System Design
-
-[ ] DevOps & CI/CD
-
-[ ] AI Engineering
-
-[ ] Cybersecurity Fundamentals
-```
-
----
-
-
-
-## 🔥 Contribution Graph
-
-<div align="center">
-
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=MehdiKoceir&theme=tokyo-night" />
+Open to internships and collaborations · [LinkedIn](https://www.linkedin.com/in/mehdi-koceir-6a56b2342/) · [Email](mailto:mehdikoceir04@gmail.com)
 
 </div>
 
----
+I build web, desktop and Android apps. I'm especially interested in what software can do locally, from making a folder searchable with an offline language model to guiding drivers through a parking lot with an ESP32.
 
-## 📫 Connect With Me
+## Selected projects
 
-<div align="center">
+| Project | What I built |
+| :--- | :--- |
+| **[FolderMind](https://github.com/MehdiKoceir/FolderMind)** | A desktop app that watches a folder and uses **Python and Ollama** to summarize and tag files locally. You can search by content while the originals stay untouched. |
+| **[AhdrAnglais](https://github.com/MehdiKoceir/English_tutor_speaking)** | An English conversation tutor for **Android**. Learners speak, see a live transcript and review feedback after practice. Built with **Kotlin and Jetpack Compose**. |
+| **[EstateFlow AI](https://github.com/MehdiKoceir/EstateFlow-)** | A real estate platform where agents manage listings and clients compare properties with an AI assistant. |
+| **[Smart Parking](https://github.com/MehdiKoceir/Parking-intelligent-)** | An **ESP32** system that counts vehicles, controls the entrance barrier and guides drivers toward available parking. |
+| **[Office Network](https://github.com/MehdiKoceir/Cisco-Small-Office-Network)** | A **Cisco** network design for a 50-person office. Separate VLANs for HR and Sales use inter-VLAN routing and automatic IP assignment via DHCP. |
 
-<a href="mailto:mehdikoceir04@gmail.com">
-<img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" />
-</a>
+## Tools I use
 
-<a href="https://www.linkedin.com/in/mehdikoceir">
-<img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" />
-</a>
+**Web** · TypeScript, React, Next.js, Node.js, Express  
+**Apps and data** · Python, Kotlin, PostgreSQL, MongoDB, SQLite  
+**Systems** · Linux, Docker, Nginx, Git, ESP32
 
-<a href="https://github.com/MehdiKoceir">
-<img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" />
-</a>
+I'm learning how to deploy and manage services with AWS, Terraform and Kubernetes.
 
-</div>
-
----
-
-<div align="center">
-
-### Building useful products and learning something new every day.
-
-<img src="https://komarev.com/ghpvc/?username=MehdiKoceir&label=Profile%20Views&color=0e75b6&style=flat" />
-
-</div>
+[Explore all my repositories →](https://github.com/MehdiKoceir?tab=repositories)
